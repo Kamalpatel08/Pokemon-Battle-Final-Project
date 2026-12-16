@@ -1,0 +1,24 @@
+{
+ "mons": {
+  "Charmander": {"type":"fire","hp":95,"speed":65,"price":200,"moves":["Scratch","Ember","Flame Wheel","Fire Blast"]},
+  "Vulpix":     {"type":"fire","hp":90,"speed":70,"price":300,"moves":["Tackle","Ember","Fire Spin","Flamethrower"]},
+  "Growlithe":  {"type":"fire","hp":105,"speed":60,"price":400,"moves":["Bite","Ember","Flame Wheel","Flamethrower"]},
+  "Squirtle":   {"type":"water","hp":110,"speed":45,"price":200,"moves":["Tackle","Water Gun","Bubble Beam","Hydro Pump"]},
+  "Psyduck":    {"type":"water","hp":100,"speed":55,"price":300,"moves":["Scratch","Water Gun","Water Pulse","Surf"]},
+  "Poliwag":    {"type":"water","hp":85,"speed":90,"price":400,"moves":["Tackle","Water Gun","Bubble Beam","Surf"]},
+  "Bulbasaur":  {"type":"grass","hp":105,"speed":50,"price":200,"moves":["Tackle","Vine Whip","Razor Leaf","Solar Beam"]},
+  "Oddish":     {"type":"grass","hp":100,"speed":35,"price":300,"moves":["Tackle","Absorb","Razor Leaf","Petal Dance"]},
+  "Bellsprout": {"type":"grass","hp":90,"speed":40,"price":300,"moves":["Bite","Vine Whip","Razor Leaf","Leaf Blade"]}
+ },
+ "moves": {
+  "Tackle":["normal",15,20], "Scratch":["normal",15,20], "Bite":["normal",18,15],
+  "Ember":["fire",18,15], "Fire Spin":["fire",20,12], "Flame Wheel":["fire",22,10], "Flamethrower":["fire",27,6], "Fire Blast":["fire",32,4],
+  "Water Gun":["water",18,15], "Water Pulse":["water",20,12], "Bubble Beam":["water",22,10], "Surf":["water",27,6], "Hydro Pump":["water",32,4],
+  "Absorb":["grass",18,15], "Vine Whip":["grass",18,15], "Razor Leaf":["grass",22,10], "Petal Dance":["grass",27,6], "Leaf Blade":["grass",27,6], "Solar Beam":["grass",32,4]
+ },
+ "items": {
+  "potion": {"name":"Potion","price":50,"image":"potion","text":"Restores 30 HP"},
+  "super":  {"name":"Super Potion","price":100,"image":"super-potion","text":"Restores 60 HP"},
+  "xspeed": {"name":"X Speed","price":100,"image":"x-speed","text":"+30 Speed this battle"}
+ }
+}

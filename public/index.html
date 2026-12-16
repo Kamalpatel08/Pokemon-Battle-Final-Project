@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pokémon Battle</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/poke-ball.png">
+</head>
+<body>
+    <header>
+        <h1><img src="images/poke-ball.png" alt=""> Pokémon Battle</h1>
+        <nav>
+            <button id="menuButton" onclick="mainMenu()">Main Menu</button>
+            <button id="logoutButton" onclick="logout()">Logout</button>
+            <button id="soundButton" onclick="toggleSound()"></button>
+        </nav>
+    </header>
+    <p id="message" role="status"></p>
+
+    <section id="login">
+        <label>Username <input id="username" maxlength="15" autocomplete="username"></label>
+        <label>Password <input id="password" type="password" autocomplete="current-password"></label>
+        <label><input id="remember" type="checkbox"> Remember Username</label>
+        <button onclick="signIn('login')">Login</button>
+        <button onclick="show('create')">Create Account</button>
+    </section>
+
+    <section id="create">
+        <label>Username <input id="newName" maxlength="15"></label>
+        <label>Password <input id="newPassword" type="password" autocomplete="new-password"></label>
+        <p>Choose your starter</p>
+        <div class="cards">
+            <label class="card"><img src="images/Charmander.png" alt="">Charmander (Fire)<input type="radio" name="starter" value="Charmander"></label>
+            <label class="card"><img src="images/Squirtle.png" alt="">Squirtle (Water)<input type="radio" name="starter" value="Squirtle"></label>
+            <label class="card"><img src="images/Bulbasaur.png" alt="">Bulbasaur (Grass)<input type="radio" name="starter" value="Bulbasaur"></label>
+        </div>
+        <button onclick="signIn('register')">Create Account</button>
+        <button onclick="show('login')">Return to Login</button>
+    </section>
+
+    <section id="page"></section>
+
+    <section id="battle">
+        <p id="status"></p>
+        <div id="field">
+            <div id="theirs" class="fighter"><p></p><div class="bar"><div></div></div><img alt="Opponent"></div>
+            <div id="mine" class="fighter"><img alt="Your Pokémon"><p></p><div class="bar"><div></div></div></div>
+        </div>
+        <div id="controls"></div>
+        <div id="log" aria-live="polite"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
