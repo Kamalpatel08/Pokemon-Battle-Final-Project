@@ -240,7 +240,7 @@ function controls() {
     $("controls").innerHTML = html + button("Forfeit", "forfeit()");
 }
 
-// ---------- Sound (made with the browser, no audio files) ----------
+// Sound effects
 const muted = () => localStorage.getItem("sound") === "off";
 function beep(pitch) {
     if (muted() || !audio) return;
